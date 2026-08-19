@@ -25,7 +25,7 @@ I build practical software, websites, APIs and machine-learning applications.
 
 <br>
 
-<h2 align="center">⚡ What I Do</h2>
+<h2 align="center">⚡ My platforms are...</h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-Developer-000000?style=for-the-badge&logo=python&logoColor=3776AB"/>
