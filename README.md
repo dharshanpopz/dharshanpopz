@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<b>💻 Developer • 🚀 Builder • 🤖 AI/ML Learner • 🔐 Cybersecurity Explorer</b>
+<b>💻 Developer • 🚀 Builder • 🤖 python • 🔐 fullstack !</b>
 </p>
 
 <br>
@@ -153,5 +153,7 @@ Currently exploring Linux, networking, cybersecurity and secure application deve
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:000000,50:ff0080,100:000000" width="100%"/>
-</p>
+
+
+
+this is my github profile and i need something different edit and animated profile nbro
